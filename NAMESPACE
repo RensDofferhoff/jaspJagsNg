@@ -1,0 +1,7 @@
+export(JAGS)
+export(MODULE)
+import(jaspBayesNg)
+import(jaspGraphsNg)
+import(jaspNg)
+import(jaspStatsNg)
+import(stats)
