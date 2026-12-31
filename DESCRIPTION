@@ -4,8 +4,8 @@ Title: NEO JASP JAGS Module (R NG SDK)
 Version: 0.1.0
 Authors@R: person("JASP", "Team", email = "info@jasp-stats.org", role = c("aut", "cre"))
 Description: Complete R Next-Generation port of Classic jaspJags (Bayesian graphical
-    models with Martyn Plummer's JAGS 5 Markov chain Monte Carlo engine via rjags,
-    runjags, and coda) with content-addressed step caching, cooperative cancellation,
+    models with Martyn Plummer's JAGS 5 Markov chain Monte Carlo engine via rjags
+    and coda) with content-addressed step caching, cooperative cancellation,
     live workspace dataset sample export, and theme-free Vega-Lite v6 plots via
     jaspGraphsNg.
 License: GPL (>= 2)
@@ -16,11 +16,10 @@ Imports:
     jaspStatsNg,
     jaspBayesNg,
     rjags,
-    runjags,
     coda,
-    stringr,
     stats
 Suggests:
+    runjags,
     testthat
 Config/testthat/edition: 3
 Remotes:

@@ -35,9 +35,7 @@ Form
 				+	"- jaspNg\n"
 				+	"- jaspStatsNg\n"
 				+	"- rjags\n"
-				+	"- runjags\n"
 				+	"- stats\n"
-				+	"- stringr\n"
 	columns: 1
 	JAGSTextArea
 	{
